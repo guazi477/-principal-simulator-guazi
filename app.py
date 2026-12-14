@@ -6,7 +6,7 @@ from openai import OpenAI
 # ==========================================
 # 🛠️ 第一部分：基本设置
 # ==========================================
-API_KEY = st.secrets["DEEPSEEK_API_KEY"]
+API_KEY ="sk-a9c80e333c914a098f8bcebefc2a23ec"
 BASE_URL = "https://api.deepseek.com"
 client = OpenAI(api_key=API_KEY, base_url=BASE_URL)
 
